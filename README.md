@@ -12,7 +12,6 @@ I currently work at Seasia Infotech, where I've built apps for logistics, e-comm
 | [AgentHub](https://github.com/rtksng/agenthub) | A mobile app for creating and chatting with AI agents, made for non-technical people | React Native, Expo, Express, MongoDB, Claude API |
 | [Ridgeline](https://github.com/rtksng/bikegame) | A hard-enduro motorbike game that runs in the browser | TypeScript, React, Three.js |
 | [Domino Smash](https://github.com/rtksng/smash) | A physics puzzle game with 136 levels | Unity, C# |
-| [Design engineer roadmap](https://der-phi.vercel.app) | An interactive 12-week learning plan ([code](https://github.com/rtksng/der)) | JavaScript, HTML, CSS |
 
 At work, I also built the responsive web platform for [Sound Money](https://sound.money), a service for buying and storing gold and silver.
 
