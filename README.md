@@ -1,8 +1,8 @@
 # Hi, I'm Ritik Singh
 
-I'm a full stack engineer from India with 4 years of experience building web and mobile apps. I work mostly with Next.js, React, Node.js, NestJS and PostgreSQL, and I like owning a product from the interface through to the API and deployment.
+**Full Stack & AI Engineer**
 
-I currently work at Seasia Infotech, where I've built apps for logistics, e-commerce, healthcare, education and food delivery.
+I build web, mobile and AI apps with Next.js, React, NestJS, Python and the Claude API.
 
 ## Projects
 
@@ -12,18 +12,19 @@ I currently work at Seasia Infotech, where I've built apps for logistics, e-comm
 | [Ridgeline](https://github.com/rtksng/bikegame) | A hard-enduro motorbike game that runs in the browser | TypeScript, React, Three.js |
 | [Domino Smash](https://github.com/rtksng/smash) | A physics puzzle game with 136 levels | Unity, C# |
 
-At work, I also built the responsive web platform for [Sound Money](https://sound.money), a service for buying and storing gold and silver.
+I also built the responsive web platform for [Sound Money](https://sound.money), a service for buying and storing gold and silver.
 
 ## Skills
 
 | Area | Tools |
 | --- | --- |
-| Languages | TypeScript, JavaScript (ES6+) |
-| Frontend | Next.js, React, React Native, Expo, Tailwind CSS |
-| Backend | Node.js, NestJS, Express, REST, GraphQL, system design |
-| Databases | PostgreSQL, MongoDB, Redis |
-| AI | OpenAI API, Claude API, MCP, local LLMs |
-| DevOps and tools | Git, GitHub Actions, CI/CD, Railway, Figma, Cursor, Claude Code, Codex |
+| AI | Claude API, OpenAI API, MCP, AI agents, AI memory (Mem0), voice AI (ElevenLabs), local LLMs |
+| AI coding tools | Claude Code, Cursor, Codex |
+| Languages | TypeScript, JavaScript (ES6+), Python, C# |
+| Frontend | Next.js, React, React Native, Expo, Tailwind CSS, Three.js, Framer Motion, GSAP |
+| Backend | Node.js, NestJS, Express, FastAPI, REST, GraphQL, BullMQ, system design |
+| Databases | PostgreSQL, MongoDB, Redis, Supabase, Prisma |
+| DevOps and tools | Git, GitHub Actions, CI/CD, Railway, Vercel, Vitest, Playwright, Figma, Unity |
 
 ## Open source
 
