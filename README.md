@@ -8,6 +8,7 @@ I build web, mobile and AI apps with Next.js, React, NestJS and Python.
 
 | Project | What it is | Built with |
 | --- | --- | --- |
+| [Pixel Society](https://github.com/rtksng/agent-simulation) | A simulation where 14 AI agents live in a cartoon town, choose partners and compete in challenges | TypeScript, Next.js, NestJS, Phaser, Socket.IO |
 | [Surgical & Medical Equipment Platform](https://github.com/rtksng/smp) | An online store with an admin dashboard, API and delivery app | Next.js, NestJS, React Native, PostgreSQL, Redis |
 | [Ridgeline](https://github.com/rtksng/bikegame) | A hard-enduro motorbike game that runs in the browser | TypeScript, React, Three.js |
 | [Domino Smash](https://github.com/rtksng/smash) | A physics puzzle game with 136 levels | Unity, C# |
