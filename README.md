@@ -9,7 +9,6 @@ I currently work at Seasia Infotech, where I've built apps for logistics, e-comm
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [Surgical & Medical Equipment Platform](https://github.com/rtksng/smp) | An online store with an admin dashboard, API and delivery app | Next.js, NestJS, React Native, PostgreSQL, Redis |
-| [AgentHub](https://github.com/rtksng/agenthub) | A mobile app for creating and chatting with AI agents, made for non-technical people | React Native, Expo, Express, MongoDB, Claude API |
 | [Ridgeline](https://github.com/rtksng/bikegame) | A hard-enduro motorbike game that runs in the browser | TypeScript, React, Three.js |
 | [Domino Smash](https://github.com/rtksng/smash) | A physics puzzle game with 136 levels | Unity, C# |
 
