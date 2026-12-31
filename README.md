@@ -2,7 +2,7 @@
 
 **Full Stack & AI Engineer**
 
-I build web, mobile and AI apps with Next.js, React, NestJS, Python and the Claude API.
+I build web, mobile and AI apps with Next.js, React, NestJS and Python.
 
 ## Projects
 
@@ -18,7 +18,7 @@ I also built the responsive web platform for [Sound Money](https://sound.money),
 
 | Area | Tools |
 | --- | --- |
-| AI | Claude API, OpenAI API, MCP, AI agents, AI memory (Mem0), voice AI (ElevenLabs), local LLMs |
+| AI | OpenAI API, MCP, AI agents, AI memory (Mem0), voice AI (ElevenLabs), local LLMs |
 | AI coding tools | Claude Code, Cursor, Codex |
 | Languages | TypeScript, JavaScript (ES6+), Python, C# |
 | Frontend | Next.js, React, React Native, Expo, Tailwind CSS, Three.js, Framer Motion, GSAP |
